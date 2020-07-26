@@ -21,6 +21,8 @@ And then from Python:
 nan
 >>> eng.akiles2d.electrons.parabolic.Ueff(0.7, matlab.double([0.5, 0.3]), 0.0, 0.0)                                                                                                                                                       
 matlab.double([[-0.5,-0.3]])
+>>> eng.akiles2d.electrons.parabolic.getmomenta(1.0, 0.0, 0.0, 0.0, 0.0, 0.0, nargout=3)
+(0.0, 0.0, 0.0)
 ```
 
 Beware of data types!
