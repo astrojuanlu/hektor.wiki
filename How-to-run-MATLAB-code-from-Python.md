@@ -2,6 +2,12 @@ This requires adding custom functions to the MATLAB `PATH`, therefore it seems e
 
 https://www.mathworks.com/help/matlab/matlab_external/connect-python-to-running-matlab-session.html
 
+From MATLAB:
+
+```
+>> matlab.engine.shareEngine 
+```
+
 And then from Python:
 
 ```python
