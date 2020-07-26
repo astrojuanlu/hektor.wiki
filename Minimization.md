@@ -3,3 +3,4 @@
 3. Some SciPy functions have no references in the documentation, like [`scipy.optimize.minimize_scalar`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize_scalar.html)
 4. The convergence of these methods does not match what MATLAB `fzeros` achieves
   - "Algorithms for Minimization without Derivatives" https://maths-people.anu.edu.au/~brent/pub/pub011.html
+  - http://www.pdas.com/fmm.html
