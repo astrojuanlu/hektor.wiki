@@ -19,6 +19,8 @@ And then from Python:
 <matlab.engine.matlabengine.MatlabFunc object at 0x7f38e836f990>
 >>> eng.akiles2d.potential.parabolic.phi(0.0, 0.0, 0.0)
 nan
+>>> eng.akiles2d.electrons.parabolic.Ueff(0.7, matlab.double([0.5, 0.3]), 0.0, 0.0)                                                                                                                                                       
+matlab.double([[-0.5,-0.3]])
 ```
 
 Beware of data types!
