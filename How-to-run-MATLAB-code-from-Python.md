@@ -4,7 +4,7 @@ https://www.mathworks.com/help/matlab/matlab_external/connect-python-to-running-
 
 From MATLAB:
 
-```
+```matlab
 >> matlab.engine.shareEngine 
 ```
 
